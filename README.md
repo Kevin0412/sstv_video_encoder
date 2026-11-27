@@ -6,9 +6,13 @@ It can encode 96 frames which sizes are 64x40.它可以编码96帧，大小64x40
 
 [![Render gallery](https://github.com/Kevin0412/sstv_video_encoder/actions/workflows/render-gallery.yml/badge.svg)](https://github.com/Kevin0412/sstv_video_encoder/actions/workflows/render-gallery.yml)
 
-![Generated preview](docs/generated/preview.webp)
+| Input video / 原始输入动画 | Encoded image / SSTV 编码图 |
+| :---: | :---: |
+| ![Original 96-frame input animation](docs/generated/input.gif) | ![Encoded SSTV image](docs/generated/preview.webp) |
 
-Original encode() function, executed on 96 synthetic moving-pattern frames (no external video required). The artifact includes the input animation and encoded image.
+The original `encode()` function packs 96 monochrome 64×40 input frames into a single 320×256 RGB image. The two previews show the same synthetic moving-pattern sequence before and after encoding; the input animation is enlarged for readability.
+
+原始 `encode()` 将 96 帧 64×40 黑白画面编码到一张 320×256 彩色图像中。左侧为放大显示的原始动画，右侧为对应的编码图（使用合成测试画面，不是 Bad Apple 原视频）。
 
 [Download workflow artifacts](https://github.com/Kevin0412/sstv_video_encoder/actions).
 

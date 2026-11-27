@@ -21,4 +21,5 @@ for n in range(96):
 encoded=Image.fromarray(img[:,:,::-1])
 encoded.save(out/"encoded.png")
 frames[0].save(out/"input.gif",save_all=True,append_images=frames[1:],duration=100,loop=0)
+(preview/"input.gif").write_bytes((out/"input.gif").read_bytes())
 encoded.resize((640,512),Image.Resampling.NEAREST).save(preview/"preview.webp",quality=90)
