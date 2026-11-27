@@ -14,6 +14,14 @@ The original `encode()` function packs 96 monochrome 64×40 input frames into a 
 
 原始 `encode()` 将 96 帧 64×40 黑白画面编码到一张 320×256 彩色图像中。左侧为放大显示的原始动画，右侧为对应的编码图（使用合成测试画面，不是 Bad Apple 原视频）。
 
+### SSTV audio spectrogram / SSTV 音频频谱
+
+![Scottie DX spectrogram of the actual encoded image](docs/generated/spectrogram.webp)
+
+The encoded image above is converted to a real Scottie DX WAV by [PySSTV](https://github.com/dnet/pySSTV). The spectrogram shows the complete transmission and a close-up of the first 8 seconds, including the VIS header and image scan tones. Download the full WAV from the workflow artifacts to listen or test a receiver.
+
+将上方编码图通过 PySSTV 的 Scottie DX 模式转换为真实音频。频谱展示完整传输与前 8 秒的细节（含 VIS 帧头和图像扫描信号）。完整 WAV 仅保存在 Actions artifacts 中，不提交到 Git。
+
 [Download workflow artifacts](https://github.com/Kevin0412/sstv_video_encoder/actions).
 
 The original video is bad apple.原视频是bad apple。
